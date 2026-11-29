@@ -1,0 +1,41 @@
+{
+  "tanggal": "2026-11-29 15:59",
+  "b": {
+    "n_cluster": 46,
+    "event_id_sha1_40cluster": "9517d553f3ad1ea535c7175b7a60f3c85bba2652",
+    "round": 4
+  },
+  "c": {
+    "seed_kedekatan_min": 0.5,
+    "bobot_yakin": {
+      "yakin": 1.0,
+      "ragu": 0.5
+    },
+    "bobot_tanpa_nama": 0.0,
+    "ls_knn": 15,
+    "ls_alpha": 0.2,
+    "fitur_blok": [
+      "color_pre",
+      "color_post"
+    ],
+    "c_pca": 128,
+    "lr_C": 1.0,
+    "class_weight": "balanced"
+  },
+  "seed": 42,
+  "distribusi_prediksi": {
+    "Earthquake": 579,
+    "Explosion": 0,
+    "Fire": 941,
+    "Hurricane": 1373,
+    "Tsunami": 150,
+    "Volcano": 137
+  },
+  "versi_lib": {
+    "python": "3.12.7",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}
