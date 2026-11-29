@@ -1,14 +1,12 @@
-# DRAF: ditimpa otomatis oleh 01_model.ipynb saat MODE_UJI = False
-# Bagian classifier (versi run5_final, seno)
-numpy==2.5.3
-pandas==3.0.5
+numpy==2.5.5
+pandas==3.1.1
 pyarrow==26.0.1
 scipy==1.18.1
 scikit-learn==1.9.1
 joblib==1.6.0
-# Bagian ekstraksi DINOv2-L (versi Kaggle hafizh/v3.1; di sana numpy==2.1.3, pandas==2.3.3)
-torch==2.11.0+cu130
+torch==2.14.1
+torchvision==0.29.2
 transformers==5.24.1
-timm==1.0.30
-opencv-python==4.14.0
-tqdm
+timm==1.0.31
+opencv-python==5.1.0
+Pillow==11.3.0
